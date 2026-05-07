@@ -41,7 +41,7 @@
 
 ## 在线阅读
 
-打开 [index.html](index.html) 可获得更好的阅读体验。
+打开 [https://xwen111.github.io/ai-wave-guide/](https://xwen111.github.io/ai-wave-guide/) 可获得更好的阅读体验。
 
 ---
 
